@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 46" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 46" fill="none">
 
   <!-- ── ICON: Diamond frame + arch ───────────────────── -->
   <path d="M23 2 L44 23 L23 44 L2 23 Z"
@@ -20,15 +20,17 @@
     font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
     font-size="13"
     font-weight="300"
-    letter-spacing="5.5"
-    fill="#0c0c0c">SELIM SAFAK</text>
+    letter-spacing="3.5"
+    textLength="136" lengthAdjust="spacing"
+    fill="#0c0c0c">S PREMIUM</text>
 
   <!-- ── SUBTITLE ──────────────────────────────────────── -->
   <text x="64.5" y="36"
     font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
     font-size="6.5"
     font-weight="400"
-    letter-spacing="4"
-    fill="#9a9a9a">PREMIUM  PROPERTIES</text>
+    letter-spacing="7"
+    textLength="135" lengthAdjust="spacing"
+    fill="#9a9a9a">PROPERTIES</text>
 
 </svg>

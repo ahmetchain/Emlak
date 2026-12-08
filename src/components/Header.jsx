@@ -68,7 +68,7 @@ export default function Header() {
 
           {/* RIGHT — Logo */}
           <Link to="/" className="flex items-center">
-            <img src={logoSvg} alt="Prima Properties" className="h-8 w-auto" />
+            <img src={logoSvg} alt="S Premium Properties" className="h-8 w-auto" />
           </Link>
         </div>
       </header>
@@ -86,7 +86,7 @@ export default function Header() {
           >
             <X size={20} strokeWidth={1.7} />
           </button>
-          <img src={logoSvg} alt="Prima Properties" className="h-7 w-auto invert opacity-70" />
+          <img src={logoSvg} alt="S Premium Properties" className="h-7 w-auto invert opacity-70" />
         </div>
 
         <nav className="flex-1 flex flex-col justify-center px-8 gap-2">

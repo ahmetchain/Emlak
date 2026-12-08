@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import logoSvg from "../assets/logo/prima.svg";
 
 export default function Footer() {
   const containerAnimation = {
@@ -39,15 +40,15 @@ export default function Footer() {
       >
         {/* Logo and Navigation */}
         <motion.div variants={itemAnimation}>
-          <motion.h1 
+          <motion.img
+            src={logoSvg}
+            alt="S Premium Properties"
             initial={{ y: 20, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
-            className="text-2xl font-bold mb-6 text-white"
-          >
-            الشعار
-          </motion.h1>
+            className="h-10 w-auto mb-6 brightness-0 invert"
+          />
           <motion.nav>
             <ul className="space-y-3 text-sm">
               <motion.li
@@ -109,9 +110,7 @@ export default function Footer() {
             viewport={{ once: true }}
             className="text-sm leading-relaxed mb-6"
           >
-            حي سيفجي، شارع ٩٠٢ رقم: ١٠/A
-            <br />
-            غازي أمير / إزمير
+            الكويت • قطر • الإمارات العربية المتحدة
           </motion.p>
           <motion.h3 
             initial={{ y: 20, opacity: 0 }}
@@ -129,9 +128,7 @@ export default function Footer() {
             viewport={{ once: true }}
             className="text-sm leading-relaxed"
           >
-            حي فاتح، شارع الصناعة رقم: ٢٧/A
-            <br />
-            غازي أمير / إزمير
+            الكويت • قطر • الإمارات العربية المتحدة
           </motion.p>
         </motion.div>
 

@@ -35,7 +35,7 @@ export default function LoadingScreen({ onDone }) {
       {/* Logo — brightness-0 invert turns the dark SVG fully white */}
       <motion.img
         src={logoSvg}
-        alt="Selim Safak"
+        alt="S Premium Properties"
         className="w-56 sm:w-72 h-auto mb-14 brightness-0 invert"
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
